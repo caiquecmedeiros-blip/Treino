@@ -1,0 +1,111 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #1e1e1e;
+  padding: 15px;
+  text-align: center;
+  font-size: 1.5em;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background-color: #2b2b2b;
+}
+
+nav button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  background-color: #2b2b2b;
+  color: white;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+nav button:hover, nav button.active {
+  background-color: #3b3b3b;
+}
+
+.content {
+  padding: 20px;
+  display: none;
+}
+
+.content.active {
+  display: block;
+}
+
+.exercise {
+  background-color: #1f1f1f;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.exercise h3 {
+  margin: 0 0 10px;
+}
+
+.exercise iframe {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  border: none;
+}
+
+.exercise button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background-color: #007bff;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.exercise button.completed {
+  background-color: #28a745;
+}
+
+#progress {
+  font-size: 1.2em;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+#calendar {
+  margin: 30px auto;
+  width: 90%;
+  max-width: 400px;
+  background: #1f1f1f;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+#calendar table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#calendar th, #calendar td {
+  padding: 8px;
+  text-align: center;
+}
+
+.done {
+  background-color: #28a745;
+  border-radius: 50%;
+  color: white;
+}
